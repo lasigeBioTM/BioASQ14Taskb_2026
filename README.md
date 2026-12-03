@@ -7,7 +7,7 @@ generation).
 > Developed by Diogo Antunes under the supervision of Francisco M. Couto
 > (LASIGE, Faculty of Sciences, University of Lisbon).
 >
-> For the Working Notes click [here](https://clef-staging.pages.dev/paper6.pdf)
+> For the Working Notes click [here]([https://clef-staging.pages.dev/paper6.pdf](https://ceur-ws.org/Vol-4283/paper6.pdf))
 
 ---
 
